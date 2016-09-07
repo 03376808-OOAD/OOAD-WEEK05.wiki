@@ -29,6 +29,9 @@
 
 ### Composition
 
+ 
+<img src="https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/Picture2.png" width="500">
+
 
 ### Decomposition
 * Class ห้องเรียนสามารถแบ่งออกได้เป็น
@@ -38,4 +41,4 @@
  * Class นักศึกษา
  * Class อาจารย์
 
-
+<img src="https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/Picture3.png" width="500">
