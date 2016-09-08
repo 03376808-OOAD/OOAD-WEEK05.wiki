@@ -13,7 +13,15 @@ Aggregation |  Composition
 ## การใช้เครื่องหมาย
 
 ### Aggregation
- ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/aggregation.png?raw=true)
+เครื่องหมายที่ใช้กับ Aggregation เป็นลูกศรเส้นทึบ มีปลายเป็นสี่เหลี่ยมข้าวหลามตัดหรือขนมเปียกปูนแบบโปร่งใส
+
+ ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/Aggregation.png?raw=true)
+
+วิธีการจดจำคือ Aggregation เป็นความสัมพันธ์แบบหลวมๆ สามารถถอดประกอบ แล้วนำไป reuse ได้
 
 ### Composition
- ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/composition.png?raw=true)
+เครื่องหมายที่ใช้กับ Composition เป็นลูกศรเส้นทึบ มีปลายเป็นสี่เหลี่ยมข้าวหลามตัดหรือขนมเปียกปูนแบบทึบ
+
+ ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/Composition.png?raw=true)
+
+วิธีการจดจำคือ Aggregation เป็นความสัมพันธ์แบบหแน่นแฟ้น ไม่สามารถถอดประกอบ แล้วนำไป reuse ได้
