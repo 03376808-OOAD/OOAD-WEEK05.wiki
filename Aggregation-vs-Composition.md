@@ -3,22 +3,17 @@
 
 เราสามารถพิจารณาได้จากการคงอยู่ของวัตถุย่อย หลังจากที่วัตถุใหญ่ถูกทำลาย
 
+ ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/comp%20vs%20aggre.png?raw=true)
+
 Aggregation |  Composition
 ----------- | ------------
-รถ -> ล้อยาง | ร่างกาย -> สมอง
-วัตถุล้อยาง สามารถถอดออกจาก วัตถุ รถยนต์ ได้ <br>ถึงแม้ว่าภายหลังจะมีการทำลายวัตถุรถยนต์ <br>แต่ล้อยางก็ยังคงอยู่ สามารถนำไปใช้กับ รถยนต์คันอื่น| วัตถุสมอง เป็นส่วนหนึ่งของ วัตถุร่างกาย แต่ไม่สามารถถอดเก็บไว้ <br> เพื่อนำไปใช้กับร่างกายอื่นๆ ได้  
+รถ -> ล้อยาง | ร่างกาย -> เซลล์
+วัตถุล้อยาง สามารถถอดออกจาก วัตถุรถยนต์ <br>ถึงแม้ว่าภายหลังจะมีการทำลายวัตถุรถยนต์ <br>แต่ล้อยางก็ยังคงอยู่ สามารถนำไปใช้กับ รถยนต์คันอื่นได้| วัตถุเซลล์ เป็นส่วนหนึ่งของ วัตถุร่างกาย <br>แต่ไม่สามารถถอดเก็บไว้ เพื่อนำไปใช้กับร่างกายอื่นๆ ได้  
 
+## การใช้เครื่องหมาย
 
+### Aggregation
+ ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/aggregation.png?raw=true)
 
-
-
-##  ตัวอย่าง Aggregation
-
-
-เราสามารถถอดล้อยางออกจากรถ แล้วไปติดตั้งที่รถคันอื่น  สามารถThe Tires can be taken off of the Car object and installed on a different one. Also, if the car gets totaled, the tires do not necessarily have to be destroyed.
-
-Composition
-
-Body -> Blood Cell
-
-When the Body object is destroyed the BloodCells get destroyed with it.
+### Composition
+ ![](https://github.com/OOAD-2559/OOAD-WEEK05/blob/master/imgs/composition.png?raw=true)
